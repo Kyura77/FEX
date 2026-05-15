@@ -1,0 +1,17 @@
+flowchart TD
+  BI[Brief Intelligence] --> RI[Reference Intelligence]
+  RI --> ED[Experience Decomposer]
+  ED --> BT[Brand Translator]
+  BT --> UX[UX Architect]
+  UX --> VS[Visual System Composer]
+  VS --> AE[Procedural Asset Engine]
+  AE --> MI[Motion & Interaction Engine]
+  MI --> FE[Frontend Implementation Agent]
+  FE --> INT[Integration Agent]
+  INT --> QA[QA Replay Visual Diff]
+  QA --> MEM[Memory Evolution Layer]
+  QA -->|fail/refine| BT
+  LV[Local Vision Tool] --> ED
+  PX[Multimodal Proxy Gateway] --> ED
+  PX --> AE
+  INT --> PX

@@ -1,0 +1,15 @@
+{
+  "name": "fex-multimodal-proxy-gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/proxy-server.ts"
+  },
+  "dependencies": {
+    "express": "latest",
+    "zod": "latest",
+    "tsx": "latest",
+    "openai": "latest",
+    "lru-cache": "latest"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "families": [
+    "AluminumProfileLine",
+    "GlassReflectionPanel",
+    "MeasurementLine",
+    "LambriModulePattern"
+  ],
+  "placement": {
+    "center_safe_area": "40%-65% width",
+    "decorative_edges": "left/right",
+    "mobile_density": "low"
+  },
+  "output": "SVG React components",
+  "forbidden": [
+    "large static png",
+    "random icons",
+    "decorative assets without role"
+  ]
+}

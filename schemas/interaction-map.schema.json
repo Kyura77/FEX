@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "InteractionMap",
+  "required": [
+    "inputs",
+    "outputs",
+    "core_loop"
+  ],
+  "properties": {
+    "inputs": {
+      "type": "array"
+    },
+    "outputs": {
+      "type": "array"
+    },
+    "core_loop": {
+      "type": "string"
+    },
+    "observations": {
+      "type": "array"
+    },
+    "unknowns": {
+      "type": "array"
+    }
+  }
+}

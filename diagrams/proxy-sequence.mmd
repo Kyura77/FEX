@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant AE as Asset Engine
+  participant INT as Integration Agent
+  participant PX as Proxy Gateway
+  participant API as Image API
+  participant QA as QA
+  AE->>INT: request visual concept
+  INT->>PX: validated request
+  PX->>PX: sanitize/rate/cost/cache
+  PX->>API: external call if enabled
+  API-->>PX: result
+  PX-->>INT: normalized response
+  INT-->>AE: concept reference
+  AE->>QA: validate and proceduralize

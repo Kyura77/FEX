@@ -1,0 +1,26 @@
+{
+  "style": "playful_handmade_vector",
+  "families": [
+    "blob_flower",
+    "soft_heart",
+    "toy_gear",
+    "shield_badge",
+    "person_symbol",
+    "fat_arrow",
+    "rounded_x",
+    "capsule"
+  ],
+  "rules": {
+    "stroke": "none",
+    "fill": "solid",
+    "edge": "irregular_rounded",
+    "center_safe_area": true,
+    "side_density": "high",
+    "mobile_density": "low"
+  },
+  "motion": {
+    "entrance": "staggered_pop",
+    "idle": "slow_float",
+    "hover": "inflate_rotate"
+  }
+}

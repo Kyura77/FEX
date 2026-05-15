@@ -1,0 +1,37 @@
+{
+  "component": "pricing_simulator",
+  "inputs": [
+    "billing_period",
+    "event_volume"
+  ],
+  "outputs": [
+    "displayed_price",
+    "discount",
+    "realtime_counter",
+    "map_density"
+  ],
+  "core_loop": "adjust volume → price changes → visual scale proof updates → CTA feels justified",
+  "states": {
+    "monthly": {},
+    "yearly": {},
+    "low_volume": {},
+    "high_volume": {}
+  },
+  "transitions": [
+    {
+      "input": "billing_period:yearly",
+      "effects": [
+        "show_discount",
+        "lower_displayed_price"
+      ]
+    },
+    {
+      "input": "event_volume:increase",
+      "effects": [
+        "increase_price",
+        "increase_counter",
+        "increase_map_density"
+      ]
+    }
+  ]
+}

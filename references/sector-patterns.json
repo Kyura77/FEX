@@ -1,0 +1,33 @@
+{
+  "JG_Aluminios": {
+    "emotional_thesis": "engenharia com aura de showroom",
+    "visual_metaphors": [
+      "alumínio como precisão",
+      "vidro como luz",
+      "portão como segurança",
+      "obra como confiança",
+      "orçamento como medida concreta"
+    ],
+    "asset_families": [
+      "technical_measure_lines",
+      "aluminum_profile_lines",
+      "glass_reflection_panels",
+      "lambri_modules",
+      "sliding_gate_shadow",
+      "hinge_and_track_abstractions"
+    ],
+    "colors": [
+      "deep navy",
+      "gold técnico",
+      "white",
+      "aluminum gray",
+      "glass transparency"
+    ],
+    "forbidden": [
+      "infantil",
+      "SaaS roxo",
+      "ícones aleatórios",
+      "fotos fake de obra"
+    ]
+  }
+}

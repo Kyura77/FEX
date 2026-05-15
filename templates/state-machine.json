@@ -1,0 +1,46 @@
+{
+  "component": "quote_simulator",
+  "states": {
+    "initial": {},
+    "project_type_selected": {},
+    "measure_entered": {},
+    "finish_selected": {},
+    "ready_to_whatsapp": {}
+  },
+  "transitions": [
+    {
+      "from": "initial",
+      "input": "select_project_type",
+      "to": "project_type_selected",
+      "outputs": [
+        "show_measure_fields"
+      ]
+    },
+    {
+      "from": "project_type_selected",
+      "input": "enter_measurements",
+      "to": "measure_entered",
+      "outputs": [
+        "complexity_hint",
+        "similar_projects"
+      ]
+    },
+    {
+      "from": "measure_entered",
+      "input": "select_finish",
+      "to": "finish_selected",
+      "outputs": [
+        "visual_preview",
+        "estimated_range"
+      ]
+    },
+    {
+      "from": "finish_selected",
+      "input": "click_whatsapp",
+      "to": "ready_to_whatsapp",
+      "outputs": [
+        "prefilled_message"
+      ]
+    }
+  ]
+}

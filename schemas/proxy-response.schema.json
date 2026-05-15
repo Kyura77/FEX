@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "ProxyResponse",
+  "required": [
+    "ok",
+    "request_id"
+  ],
+  "properties": {
+    "ok": {
+      "type": "boolean"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "result": {
+      "type": "object"
+    },
+    "error": {
+      "type": "object"
+    },
+    "cost": {
+      "type": "object"
+    },
+    "cache": {
+      "type": "object"
+    }
+  }
+}

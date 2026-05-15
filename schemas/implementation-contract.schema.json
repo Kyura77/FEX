@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "ImplementationContract",
+  "required": [
+    "project",
+    "goal",
+    "sections",
+    "components",
+    "qa_acceptance"
+  ],
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "goal": {
+      "type": "string"
+    },
+    "non_goals": {
+      "type": "array"
+    },
+    "sections": {
+      "type": "array"
+    },
+    "components": {
+      "type": "array"
+    },
+    "state_machines": {
+      "type": "array"
+    },
+    "tokens": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "motion": {
+      "type": "array"
+    },
+    "qa_acceptance": {
+      "type": "array"
+    }
+  }
+}

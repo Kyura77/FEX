@@ -1,0 +1,26 @@
+{
+  "motions": [
+    {
+      "name": "hero_reveal",
+      "trigger": "page_load",
+      "purpose": "establish_premium_presence",
+      "preset": "fade_up_stagger"
+    },
+    {
+      "name": "measurement_line_draw",
+      "trigger": "quote_step_change",
+      "purpose": "make measurement feel concrete",
+      "preset": "path_draw"
+    },
+    {
+      "name": "glass_reflection_sweep",
+      "trigger": "hover_project_card",
+      "purpose": "materiality_feedback",
+      "preset": "subtle_light_sweep"
+    }
+  ],
+  "reduced_motion": {
+    "replace_with": "opacity_only",
+    "disable_parallax": true
+  }
+}

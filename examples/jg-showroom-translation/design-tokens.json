@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "navy": "#0A1628",
+    "gold": "#D4A747",
+    "white": "#FFFFFF",
+    "aluminum": "#A7B0BA",
+    "glass": "rgba(255,255,255,0.18)"
+  },
+  "radius": {
+    "card": "24px",
+    "button": "999px"
+  },
+  "shadow": {
+    "premium": "0 24px 80px rgba(0,0,0,.28)"
+  },
+  "type_scale": {
+    "hero": "clamp(2.8rem, 7vw, 6rem)",
+    "body": "1rem"
+  }
+}

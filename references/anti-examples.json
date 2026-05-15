@@ -1,0 +1,48 @@
+{
+  "anti_patterns": [
+    {
+      "name": "SaaS roxo universal",
+      "symptoms": [
+        "gradiente roxo azul",
+        "cards genéricos",
+        "headline vaga"
+      ],
+      "why_bad": "apaga identidade do setor real"
+    },
+    {
+      "name": "Motion purpurina",
+      "symptoms": [
+        "animação sem estado",
+        "scroll sequestrando usuário",
+        "hover exagerado"
+      ],
+      "why_bad": "parece demo, não produto"
+    },
+    {
+      "name": "PNG morto decorativo",
+      "symptoms": [
+        "background gigante",
+        "sem partes animáveis",
+        "sem responsividade"
+      ],
+      "why_bad": "trava evolução e pesa a página"
+    },
+    {
+      "name": "Landing Frankenstein",
+      "symptoms": [
+        "seções copiadas de referências incompatíveis",
+        "sem tese visual"
+      ],
+      "why_bad": "bonita em pedaços, incoerente no todo"
+    },
+    {
+      "name": "CTA fantasma",
+      "symptoms": [
+        "botão escondido",
+        "ação final confusa",
+        "fluxo sem fechamento"
+      ],
+      "why_bad": "não converte"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "ProxyRequest",
+  "required": [
+    "request_id",
+    "caller_agent",
+    "task",
+    "sensitivity"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "caller_agent": {
+      "type": "string"
+    },
+    "task": {
+      "type": "string"
+    },
+    "sensitivity": {
+      "enum": [
+        "public",
+        "sanitized",
+        "private_blocked"
+      ]
+    },
+    "project_context": {
+      "type": "object"
+    },
+    "visual_grammar": {
+      "type": "object"
+    },
+    "output": {
+      "type": "object"
+    }
+  }
+}

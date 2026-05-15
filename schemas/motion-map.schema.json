@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "MotionMap",
+  "required": [
+    "motions",
+    "reduced_motion"
+  ],
+  "properties": {
+    "motions": {
+      "type": "array"
+    },
+    "reduced_motion": {
+      "type": "object"
+    },
+    "performance_budget": {
+      "type": "object"
+    }
+  }
+}

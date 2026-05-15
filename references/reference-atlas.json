@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "principle": "Referências são classificadas por mecanismo, não por beleza solta.",
+  "references": [
+    {
+      "name": "Visitors",
+      "url": "https://visitors.now",
+      "category": [
+        "pricing_simulator",
+        "conversion",
+        "realtime_visualization"
+      ],
+      "mechanism": "input de escala altera preço e prova visual em tempo real",
+      "extract": [
+        "pricing as interaction",
+        "map as proof of scale",
+        "counter as aliveness"
+      ],
+      "avoid": [
+        "copiar mapa literalmente",
+        "usar simulação falsa sem função"
+      ]
+    },
+    {
+      "name": "Vercel Ship",
+      "url": "https://godly.website/website/vercel-ship-999",
+      "category": [
+        "hero_impact",
+        "dark_tech",
+        "cinematic_motion"
+      ],
+      "mechanism": "drama técnico por tipografia, contraste e silêncio visual",
+      "extract": [
+        "large type",
+        "low density",
+        "controlled motion",
+        "technical aura"
+      ],
+      "avoid": [
+        "transformar empresa local em SaaS genérico"
+      ]
+    },
+    {
+      "name": "Notion",
+      "url": "https://godly.website/website/notion-1013",
+      "category": [
+        "clarity",
+        "modular_content",
+        "product_story"
+      ],
+      "mechanism": "clareza em blocos, narrativa modular e simplicidade operacional",
+      "extract": [
+        "bento clarity",
+        "friendly product explanation",
+        "low-friction onboarding"
+      ],
+      "avoid": [
+        "excesso de informalidade"
+      ]
+    },
+    {
+      "name": "Acctual",
+      "url": "https://godly.website/website/acctual-998",
+      "category": [
+        "fintech",
+        "trust",
+        "bento_grid"
+      ],
+      "mechanism": "confiança técnica por grids e prova visual",
+      "extract": [
+        "financial clarity",
+        "dense but controlled cards",
+        "trust signals"
+      ],
+      "avoid": [
+        "burocracia visual"
+      ]
+    },
+    {
+      "name": "Family-style playful crypto",
+      "url": "screenshot_reference_family",
+      "category": [
+        "visual_grammar",
+        "procedural_assets",
+        "playful_brand"
+      ],
+      "mechanism": "transforma tema complexo em linguagem amigável por ilustrações vetoriais orgânicas",
+      "extract": [
+        "shape families",
+        "center protected",
+        "side decorative field",
+        "flat palette"
+      ],
+      "avoid": [
+        "copiar desenhos",
+        "usar estética infantil fora de contexto"
+      ]
+    },
+    {
+      "name": "JG Alumínios target direction",
+      "url": "internal_project_direction",
+      "category": [
+        "industrial_luxury",
+        "local_service",
+        "quote_conversion"
+      ],
+      "mechanism": "showroom técnico com prova visual e orçamento guiado",
+      "extract": [
+        "metal materiality",
+        "glass reflection",
+        "measurement lines",
+        "portfolio proof",
+        "WhatsApp CTA"
+      ],
+      "avoid": [
+        "SaaS genérico",
+        "gradiente roxo",
+        "ilustração fofinha"
+      ]
+    }
+  ]
+}

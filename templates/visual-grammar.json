@@ -1,0 +1,30 @@
+{
+  "visual_language": "industrial_luxury_showroom",
+  "emotional_thesis": "engenharia com aura de showroom",
+  "palette": [
+    "#0A1628",
+    "#D4A747",
+    "#FFFFFF",
+    "#A7B0BA"
+  ],
+  "layout": "centered_hero_with_product_focus_and_technical_frames",
+  "shape_families": [
+    {
+      "name": "measurement_line",
+      "role": "precision"
+    },
+    {
+      "name": "glass_reflection",
+      "role": "light_and_premium_finish"
+    },
+    {
+      "name": "aluminum_profile",
+      "role": "engineering_materiality"
+    }
+  ],
+  "constraints": {
+    "never_cover_text": true,
+    "avoid_generic_saas": true,
+    "no_childlike_shapes": true
+  }
+}

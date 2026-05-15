@@ -1,0 +1,18 @@
+{
+  "core_loop": "user configures project → interface reveals complexity and examples → CTA sends summarized quote to WhatsApp",
+  "inputs": [
+    "project_type",
+    "width",
+    "height",
+    "finish",
+    "automation",
+    "city"
+  ],
+  "outputs": [
+    "complexity_level",
+    "similar_projects",
+    "estimated_range",
+    "prefilled_whatsapp_message"
+  ],
+  "conversion_effect": "turns abstract quote request into guided concrete decision"
+}

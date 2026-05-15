@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": true,
+  "title": "VisionAnalysis",
+  "properties": {
+    "image": {
+      "type": "object"
+    },
+    "palette": {
+      "type": "array"
+    },
+    "regions": {
+      "type": "array"
+    },
+    "shape_hints": {
+      "type": "array"
+    },
+    "needs_proxy": {
+      "type": "boolean"
+    }
+  }
+}

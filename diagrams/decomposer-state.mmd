@@ -1,0 +1,11 @@
+stateDiagram-v2
+  [*] --> CaptureInitial
+  CaptureInitial --> IdentifyInteractions
+  IdentifyInteractions --> ExecuteActions
+  ExecuteActions --> CaptureAfter
+  CaptureAfter --> VisualDiff
+  VisualDiff --> BuildStateMachine
+  BuildStateMachine --> InferEmotionalThesis
+  InferEmotionalThesis --> ImplementationContract
+  ImplementationContract --> ReplayTests
+  ReplayTests --> [*]
